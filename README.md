@@ -10,11 +10,14 @@ A 50 m review zone catches four sites. At 49 m, two fall outside it. Try the off
 
 ## In the field
 
-**Environmental mapping**  
+**Environmental Sub-consultant · Surefire Environmental**  
+November 2026 – Present  
+I prepare maps and spatial records for environmental assessments in Western Australia.
 On a corridor survey, I checked tree identifiers against the field register and reconciled symbols across six map sheets. [See the mapping workflow](https://hafsapro.online/environmental-survey-maps)
 
-**Campus drawings**  
-At Murdoch University, I checked site measurements, revised AutoCAD drawings and updated space records. That contract ended in December 2026. [Explore the assignment](https://hafsapro.online/murdoch)
+**CAD Project Officer · Murdoch University**  
+October 2026 – Present · Contract  
+I check campus measurements with university teams, revise AutoCAD drawings and keep space records and revision histories up to date. [Explore the assignment](https://hafsapro.online/murdoch)
 
 ## Tools
 
@@ -61,4 +64,4 @@ I co-authored three papers on [urban resilience](https://doi.org/10.59261/jedvb.
 
 ---
 
-[View my portfolio](https://hafsapro.online/projects) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
+[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [View my portfolio](https://hafsapro.online/projects) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
