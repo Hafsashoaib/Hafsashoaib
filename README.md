@@ -2,6 +2,12 @@
 
 I work with survey teams and planners in Western Australia. I check the measurements behind a map or drawing so the next person can trace a decision back to its source.
 
+## Featured GIS project
+
+[**Which survey sites need a second look?**](https://github.com/Hafsashoaib/gis-survey-screening)
+
+A 50 m review zone catches four sites. At 49 m, two fall outside it. Try the offline map, inspect the GeoJSON in QGIS or run the Python tests to see why. This example uses synthetic records and AI-assisted code.
+
 ## In the field
 
 **Environmental mapping**  
@@ -15,6 +21,29 @@ At Murdoch University, I checked site measurements, revised AutoCAD drawings and
 - **GIS** · QGIS and ArcGIS Pro for spatial analysis and cartography
 - **Data** · Python, R and PostGIS for checking records and testing spatial queries
 - **CAD** · AutoCAD for plans and elevations, Revit and SketchUp for 3D views
+
+<details>
+<summary>More skills from my work and coursework</summary>
+
+**Spatial analysis**
+
+I use site selection, terrain analysis and geostatistical interpolation to compare locations and test assumptions. My coursework includes remote sensing with Landsat imagery, drone mapping and photogrammetry.
+
+**Spatial databases**
+
+I use SQL in PostgreSQL and PostGIS to join field records to mapped features. I also work with Python for data processing and R for vegetation analysis.
+
+**Planning and design**
+
+My planning work includes land-use mapping, road digitisation and accessible campus design. I prepare site plans, floor plans, elevations and 3D views from measurements.
+
+**Project delivery**
+
+I maintain drawing revisions, coordinate survey inputs and prepare technical reports. My environmental work includes survey mapping and draft documentation for consultant review.
+
+[Explore the illustrated skills portfolio](https://hafsapro.online/skills)
+
+</details>
 
 ## Education
 
