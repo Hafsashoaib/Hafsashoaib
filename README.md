@@ -86,4 +86,4 @@ I co-authored three papers on [urban resilience](https://hafsapro.online/researc
 
 I welcome enquiries 24/7 about independent remote or outsourced GIS, CAD and planning assignments.
 
-[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [SEEK](https://au.seek.com/profiles/hafsa-shoaib-3cm2fz7jpt) · [HafsaPro](https://hafsapro.online) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
+[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [SEEK](https://au.seek.com/profiles/hafsa-shoaib-3cm2fz7jpt) · [Freelancer portfolio](https://www.freelancer.com/u/hafsasuleman) · [HafsaPro](https://hafsapro.online) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
