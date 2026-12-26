@@ -10,16 +10,30 @@ A 50 m review zone catches four sites. At 49 m, two fall outside it. Try the off
 
 [Educational maps on ArcGIS](https://www.arcgis.com/home/user.html?user=HafsaShoaib) · [Illustrative studies on Behance](https://www.behance.net/hafsashoaib4)
 
-## In the field
+## Current work in Western Australia
 
 **Environmental Sub-consultant · Surefire Environmental**  
 November 2026 – Present  
 I prepare maps and spatial records for environmental assessments in Western Australia.
-On a corridor survey, I checked tree identifiers against the field register and reconciled symbols across six map sheets. [See the mapping workflow](https://hafsapro.online/environmental-survey-maps)
 
 **CAD Project Officer · Murdoch University**  
 October 2026 – Present · Contract  
 I check campus measurements with university teams, revise AutoCAD drawings and keep space records and revision histories up to date. [Explore the assignment](https://hafsapro.online/murdoch)
+
+**Independent survey mapping · Western Australia**  
+On a corridor survey, I checked tree identifiers against the field register and reconciled symbols across six map sheets. [See the mapping workflow](https://hafsapro.online/environmental-survey-maps)
+
+For another independent assignment, I mapped 49 vegetation sites across five sheets and 18 conservation flora locations on a separate map. A detail view made individual records readable while the inset retained the wider context.
+
+## Spatial analysis and code
+
+My [32-project portfolio](https://hafsapro.online/projects) separates commissioned work, planning concepts and university studies. These are three examples from my Curtin coursework.
+
+| Project | Method | How I checked the work |
+| --- | --- | --- |
+| Smart Orchard WA | Python classes, route selection, CSV batch input and Matplotlib | Documented 22 checks across three simulation scenarios |
+| Railway database | PostgreSQL, PostGIS, views and spatial indexes | Compared distance and point-in-polygon query results with mapped features |
+| Canola yield | Joined 8,389 observations to treatment plots in ArcGIS Pro | Examined sampling coverage and cross-validated the kriging model |
 
 ## Tools
 
@@ -50,6 +64,10 @@ I maintain drawing revisions, coordinate survey inputs and prepare technical rep
 
 </details>
 
+## Planning experience
+
+At Urban Scapers, I contributed land-use maps, road digitisation and survey evidence to the Ravi Zone Master Plan 2021–2041. I also coordinated survey inputs and reviewed junior colleagues’ drawings and reports. My collaborative LCWU thesis examined accessible routes, building access and water distribution for a campus master plan.
+
 ## Education
 
 **Curtin University** · Perth, Australia  
@@ -66,4 +84,6 @@ I co-authored three papers on [urban resilience](https://hafsapro.online/researc
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [SEEK](https://au.seek.com/profiles/hafsa-shoaib-3cm2fz7jpt) · [View my portfolio](https://hafsapro.online/projects) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
+I welcome enquiries 24/7 about independent remote or outsourced GIS, CAD and planning assignments.
+
+[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [SEEK](https://au.seek.com/profiles/hafsa-shoaib-3cm2fz7jpt) · [HafsaPro](https://hafsapro.online) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
