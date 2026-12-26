@@ -8,6 +8,8 @@ I work with survey teams and planners in Western Australia. I check the measurem
 
 A 50 m review zone catches four sites. At 49 m, two fall outside it. Try the offline map, inspect the GeoJSON in QGIS or run the Python tests to see why. This example uses synthetic records and AI-assisted code.
 
+[Educational maps on ArcGIS](https://www.arcgis.com/home/user.html?user=HafsaShoaib) · [Illustrative studies on Behance](https://www.behance.net/hafsashoaib4)
+
 ## In the field
 
 **Environmental Sub-consultant · Surefire Environmental**  
@@ -58,10 +60,10 @@ BSc in City and Regional Planning · 2021
 
 ## Research
 
-I co-authored three papers on [urban resilience](https://doi.org/10.59261/jedvb.v4i1.63), [architectural heritage](https://ijssbulletin.com/index.php/IJSSB/article/view/2491) and [light rail in Lahore](https://doi.org/10.32861/ijwpds.81.1.20).
+I co-authored three papers on [urban resilience](https://hafsapro.online/research-publications#urban-resilience), [architectural heritage](https://ijssbulletin.com/index.php/IJSSB/article/view/2491) and [light rail in Lahore](https://doi.org/10.32861/ijwpds.81.1.20).
 
-[ORCID](https://orcid.org/0009-0007-8732-3994) · [Google Scholar](https://scholar.google.com/citations?user=c9YzsnYAAAAJ) · [Full publication list](https://hafsapro.online/research-publications)
+[ORCID](https://orcid.org/0009-0007-8732-3994) · [Google Scholar](https://scholar.google.com/citations?user=c9YzsnYAAAAJ) · [ResearchGate](https://www.researchgate.net/profile/Hafsa-Shoaib) · [Full publication list](https://hafsapro.online/research-publications)
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [View my portfolio](https://hafsapro.online/projects) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
+[LinkedIn](https://www.linkedin.com/in/hafsa-shoaib-a5a642458/) · [SEEK](https://au.seek.com/profiles/hafsa-shoaib-3cm2fz7jpt) · [View my portfolio](https://hafsapro.online/projects) · [Discuss a GIS or CAD project](https://hafsapro.online/hire-cad-gis)
